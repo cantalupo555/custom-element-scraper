@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Custom Element Scraper",
+  "version": "1.0",
+  "description": "Extracts the HTML element with class 'main-info flex flex-1 flex-col gap-8' from the page and copies the HTML to the clipboard when the button is clicked.",
+  "permissions": [
+    "activeTab",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Custom Element Scraper",
+    "default_icon": "icon.svg"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
